@@ -1,4 +1,6 @@
-The library exports the TickTock constructor by default, ready for use. Example:
+The library exports the TickTock constructor by default, ready for use. 
+
+## Example
 
 ```javascript
 import $D from "[location of library]";
