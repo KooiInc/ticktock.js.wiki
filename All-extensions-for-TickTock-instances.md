@@ -74,7 +74,7 @@ As may be clear by now, a a TickTock instance is actually a wrapped `Date`. Here
 
 ☑️ `date` <ins>getter/setter</ins>
 <br>set or get date values (year, month date).
-<br<The getter return values in the *user* timeZone, use `[instance].zoneDate` for values in *instance* timeZone
+<br>The getter return values in the *user* timeZone, use `[instance].zoneDate` for values in *instance* timeZone
 <br><ins>returns</ins> `Object<String, Number|String> {values4Timezone, year, month, date}`
 
 ☑️ `dateNr` <ins>getter/setter</ins>
