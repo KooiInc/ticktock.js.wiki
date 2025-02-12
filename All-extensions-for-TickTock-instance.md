@@ -9,6 +9,7 @@ As may be clear by now, a a TickTock instance is actually a wrapped `Date`. Here
   for example `[instance.zoneYear]` or `[instance].zoneTimeValues`.
 - setters for date values, add/subtract methods and aggregated add/subtract getters 
   (e.g. `[instance].tomorrow`, `[instance].addDays([nDays])`) change (***mutate***) the instance Date value.
+- extension methods/getters returning a TickTock instance can be *chained*, e.g. `[instance].nextWeek.firstWeekDay().ISO`.
 
 ☑️ `add(whatToAdd:String|String[])` <ins>method</ins>
 <br>adds `whatToAdd` to the instance Date value. 
