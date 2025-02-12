@@ -14,7 +14,7 @@ locale and timeZone.
 <br>A TickTock instance can however *also* deliver such values for its embedded locale an timeZone using specific 
 getters like `.zoneDateTime`, `zoneDayname` or `zoneMonthname`.
 
-#### Example (locale and timeZone sensitivity)
+## Example (locale and timeZone sensitivity)
 
 ```javascript
 import $D from "[location of library]";
@@ -52,4 +52,67 @@ console.log(inChongqinInPolish.zoneDateTime);
   seconds: 0,
   milliseconds: 0 }
  */
+```
+
+## More general example: the `info` getter
+The `[instance].info` getter may explain what this library is about
+
+```javascript
+import $Date from "[location of the library]";
+
+// create an instance, within a different timeZone
+const inChina = $Date(new Date(`2025/01/23 22:00:00`), {locale: `zh`, timeZone: 'Asia/Shanghai'});
+
+console.log(inChina.info);
+/**
+   Result (developer time zone is Europe/Amsterdam, so the date wraps because of the time difference)
+   --------------------------------------------------------------------------------------------------    
+   {
+     note: "'user' are values for your locale/timeZone, 'remote' idem for the instance",
+     locales: {
+       user: { locale: 'en-US', timeZone: 'Europe/Amsterdam' },
+       remote: { locale: 'zh', timeZone: 'Asia/Shanghai' }
+     },
+     dateTime: {
+       user: {
+         values4Timezone: 'Europe/Amsterdam',
+         year: 2025,
+         month: 0,
+         date: 23,
+         hours: 22,
+         minutes: 0,
+         seconds: 0,
+         milliseconds: 0,
+         monthName: 'January',
+         weekdayNr: 4,
+         weekdayName: 'Thursday',
+         dayPeriodTime: '10:00:00 PM',
+         hasDST: true,
+         DSTActive: false,
+         string: 'Thu Jan 23 2025 22:00:00 GMT+0100 (Central European Standard Time)'
+       },
+       remote: {
+         values4Timezone: 'Asia/Shanghai',
+         year: 2025,
+         month: 0,
+         date: 24,
+         hours: 5,
+         minutes: 0,
+         seconds: 0,
+         milliseconds: 0,
+         monthName: '一月',
+         weekdayNr: 5,
+         weekdayName: '星期五',
+         dayPeriodTime: '05:00:00 AM',
+         hasDST: false,
+         DSTActive: false,
+         string: 'Fri Jan 24 2025 05:00:00 GMT+0800 (China Standard Time)'
+       }
+     },
+     offset: {
+       fromUserTime: 'Asia/Shanghai 7 hours ahead of Europe/Amsterdam',
+       fromUTC: 'Asia/Shanghai 8 hours ahead of GMT'
+     }
+   }
+*/
 ```
