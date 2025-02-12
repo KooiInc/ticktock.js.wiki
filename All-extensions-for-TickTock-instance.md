@@ -1,6 +1,6 @@
 As may be clear by now, a a TickTock instance is actually a wrapped `Date`. Here is a description of all the setters/getters and methods an instance encapsulates.
 
-### Notes
+## Notes
 - in the following list the TickTock constructor is referred to as `$D`.
 - getters for date values return a zero based month (like `[date instance]getMonth()`, january = 0).  
   Setters for `month` are also zero based. So `[instance].month = 0` sets the month to january.
@@ -10,7 +10,6 @@ As may be clear by now, a a TickTock instance is actually a wrapped `Date`. Here
 - setters for date values, add/subtract methods and aggregated add/subtract getters 
   (e.g. `[instance].tomorrow`, `[instance].addDays([nDays])`) change (***mutate***) the instance Date value.
 
-<!--LIST-->
 ☑️ `add(whatToAdd:String|String[])` <ins>method</ins>
 <br>adds `whatToAdd` to the instance Date value. 
 <br>**Note**: `whatToAdd` can be a single string (e.g. '1 week, 3 hours, -5 minutes'), or 1 or more strings (e.g. '2 years', '1 month')
