@@ -3,5 +3,5 @@
 &nbsp;&nbsp;&nbsp;☑️ [[Importing and using the module]]
 <br>&nbsp;&nbsp;&nbsp;☑️ [[The TickTock 'constructor']]
 <br>&nbsp;&nbsp;&nbsp;☑️ [[locale and timeZone sensitivity]]
-<br>&nbsp;&nbsp;&nbsp;☑️ [[All extensions for TickTock instance]]
+<br>&nbsp;&nbsp;&nbsp;☑️ [[All extensions for TickTock instances]]
 </details>
