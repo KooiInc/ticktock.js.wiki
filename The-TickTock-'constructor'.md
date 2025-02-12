@@ -5,9 +5,9 @@ for a [`Date`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference
 <br>When one creates a TickTock instance, it can be used like a regular JS `Date`.
 <br>This means that all native methods and properties for a `Date` can be used with an instance (e.g. `[instance].toLocaleString()`).
 
-The constructor encapsulates a small number of *static getters/methods*.
-
 ## Constructor static methods and getters
+
+The constructor encapsulates a small number of *static getters/methods*, described hereafter.
 
 ☑️ `daysInMonth(month:Number)` <ins>method</ins>
 <br>retrieves the number of days in `month`, a number from 1 (january) to 12 (december).
