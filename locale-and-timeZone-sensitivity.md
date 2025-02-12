@@ -1,4 +1,3 @@
-### locale and timeZone sensitivity
 A 'ticktock date' can be instantiated with locale and time zone information. That information will be embedded within 
 the instance (retrievable by the instance property `localeInfo`) and used for (among other things) display or formatting the date (e.g. 
 `[instance].local` or `[instance].localeString`). For example, when a ticktock date is instantiated with locale `pl-PL`,
