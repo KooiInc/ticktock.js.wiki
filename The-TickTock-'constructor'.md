@@ -34,16 +34,16 @@ Date is invalid, will return `[TickTock constructor].now`
 <br>retrieves the weekday names (long and short) for the given `locale` (e.g. `"fr-FR"`, `"zh"`)
 <br><ins>returns</ins> `Object<String, Array<String>> {long, short}`
 
-☑️ `now` <ins>getter</ins>
-<br>converts the current Date to a TickTock instance, within the user locale/timeZone.
-<br><ins>returns</ins> new TickTock instance
-
 ☑️ `monthCalendar({year:Number, monthNr:Number, locale:String})` <ins>method</ins>
 <br>creates an Array containing TickTock instances for all Dates in `month` for `year`.
 If a valid `locale` is given (e.g. `nl-BE`, `pl`) calendar Date instances encapsulate that locale, 
 otherwise the default (user) locale.
 <br>**Note**: `month` is zero based, so january = 0, december = 11.
 <br><ins>returns</ins> `Array<String>`
+
+☑️ `now` <ins>getter</ins>
+<br>converts the current Date to a TickTock instance, within the user locale/timeZone.
+<br><ins>returns</ins> new TickTock instance
 
 ☑️ `timeAcrossZones({timeZoneDate:Date|String, timeZoneID:String, userTimeZoneID:String})` <ins>method</ins>
 <br>calculates what date and time it is for `timeZoneDate` in `timeZoneId` in the `userTimeZoneID` time zone. When
@@ -89,12 +89,6 @@ $D.timeAcrossZones( {
 */
 ```
 
-☑️ `yearCalendar({year:Number, locale:String})` <ins>method</ins>
-<br>creates an Object containing for every month of the `year` an array of TickTock instances for all Dates in that month.
-If `locale` is given (e.g. `de-DE`, `fr`) and valid the calendar Date instances encapsulates that locale, 
-otherwise the default (user) locale.
-<br><ins>returns</ins> `Object<String, Number|Object<String, Array<TickTock instance>>>`
-
 ☑️ `validateLocaleInformation({locale:String, timeZone:String, logError:Boolean})` <ins>method</ins>
 <br>validates `locale` and/or `timeZone`. When (one of) `locale`/`timeZone` is not valid, its values
 for the user (your) computer are returned, otherwise an Object for the given values.
@@ -115,7 +109,17 @@ $D.validateLocaleInformation({timeZone: `Pacific/Auland`})
 $D.validateLocaleInformation({locale:`english` /*invalid!*/, timeZone: `Pacific/Auland`}) 
 // ↳ {locale: '[user locale]', timeZone: [user time zone id], ...}
 ```
-### add custom methods and/or getters
+
+☑️ `yearCalendar({year:Number, locale:String})` <ins>method</ins>
+<br>creates an Object containing for every month of the `year` an array of TickTock instances for all Dates in that month.
+If `locale` is given (e.g. `de-DE`, `fr`) and valid the calendar Date instances encapsulates that locale, 
+otherwise the default (user) locale.
+<br><ins>returns</ins> `Object<String, Number|Object<String, Array<TickTock instance>>>`
+
+
+## Add custom methods and/or getters
+Using the static `addCustom` method one can add one's own methods and/or getters to be used in instances.
+
 ☑️ `addCustom({ name, method, enumerable, isGetter })` <ins>method</ins>
 <br>the `addCustom` method enables creating custom methods and/or getters for instances.
 <br><ins>returns</ins> nothing
