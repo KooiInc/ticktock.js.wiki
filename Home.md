@@ -1,1 +1,1 @@
-[Importing and using the module](/Wiki/Importing-and-using-the-module)
+[Importing and using the module](https://kooiinc.github.io/Wiki/Importing-and-using-the-module)
