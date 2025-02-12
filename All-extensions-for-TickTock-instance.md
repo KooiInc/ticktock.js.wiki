@@ -1,5 +1,3 @@
-## Current extensions for a TickTock instance
-
 As may be clear by now, a a TickTock instance is actually a wrapped `Date`. Here is a description of all the setters/getters and methods an instance encapsulates.
 
 ### Notes
