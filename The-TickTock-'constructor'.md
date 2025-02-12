@@ -2,8 +2,8 @@ The TickTock 'constructor' is a simple *function* (see [[Importing and using the
 
 **Note**: a TickTock instance is actually a [`Proxy`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Proxy)
 for a [`Date`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date) instance.
-<br>When one creates a TickTock instance, it can be used like a regular JS `Date`.
-<br>This means that all native methods and properties for a `Date` can be used with an instance (e.g. `[instance].toLocaleString()`).
+<br>When one creates a TickTock instance, it can be used like a regular JS `Date` (e.g. `[TickTock instance].setDate(...)`). 
+In other words: all native methods for a `Date` can be used with an instance.
 
 ## Constructor static methods and getters
 
@@ -55,11 +55,13 @@ specific Date and time in `timeZoneID`*"?
 
 *Examples* `timeAcrossZones`
 ```javascript
+// Note: developer timeZone is Europe/Amsterdam
+
 import $D from "[location of the library]";
 $D.timeAcrossZones( {
   timeZoneDate: new Date("2025/01/15 15:00:00"),
   timeZoneID: "Pacific/Auckland" } );
-/* ↳ result (developer timeZone is Europe/Amsterdam) 
+/* ↳ result
 {
   remoteTimezone: "Pacific/Auckland",
   userTimezone: "Europe/Amsterdam",
