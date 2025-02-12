@@ -1,4 +1,4 @@
-## Index
+## Contents
 
 - [[Importing and using the module]]
 - [[The TickTock 'constructor']]
