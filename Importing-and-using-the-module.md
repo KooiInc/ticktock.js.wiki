@@ -1,4 +1,3 @@
-### Importing and using
 The library exports the TickTock constructor by default, ready for use. Example:
 
 ```javascript
