@@ -1,7 +1,6 @@
-## Contents
-
-- [[Importing and using the module]]
-- [[The TickTock 'constructor']]
-- [[TickTock instances are JS Date Proxies]]
-- [[locale and timeZone sensitivity]]
-- [[All extensions for TickTock instance]]
+☑️ [[Wiki home|Home]]
+<br>☑️ [[Importing and using the module]]
+<br>☑️ [[The TickTock 'constructor']]
+<br>☑️ [[TickTock instances are JS Date Proxies]]
+<br>☑️ [[locale and timeZone sensitivity]]
+<br>☑️ [[All extensions for TickTock instance]]
