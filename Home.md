@@ -9,6 +9,5 @@ The bundled file size is a mere 20kb.
 
 ☑️ [[Importing and using the module]]
 <br>☑️ [[The TickTock 'constructor']]
-<br>☑️ [[TickTock instances are JS Date Proxies]]
 <br>☑️ [[locale and timeZone sensitivity]]
 <br>☑️ [[All extensions for TickTock instance]]
