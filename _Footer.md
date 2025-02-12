@@ -1,1 +1,1 @@
-Back to [[Wiki home page|TickTock wiki home]]
+Back to [[Wiki home page|Home]]
