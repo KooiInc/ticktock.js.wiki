@@ -45,9 +45,6 @@ As may be clear by now, a a TickTock instance is actually a wrapped `Date`. Here
 <br>**note**: absolute, future instance Dates will also show a value
 <br><ins>returns</ins> `String`
 
-☑️ `ageFullUntil(untilDate:Date|TickTock instance)` <ins>method</ins>
-<br>the age from the instance Date to `untilDate`
-<br><ins>returns</ins> `String`
 </details>
 
 <details><summary>B</summary>
@@ -118,6 +115,10 @@ As may be clear by now, a a TickTock instance is actually a wrapped `Date`. Here
 <br>**note**: timeZone specific for both the instance Date and `differenceToDate`.
 <br>In other words, will accurately calculate the difference between two dates in different time zones.
 <br><ins>returns</ins> `Object<String, String|Number`>
+
+☑️ `differenceUntil(untilDate:Date|TickTock instance)` <ins>method</ins>
+<br>the age from the instance Date to `untilDate`
+<br><ins>returns</ins> `String`
 
 ☑️ `DSTActive` <ins>getter</ins>
 <br>is **D**aylight **S**aving **T**ime active for the instance Date in its timeZone (see also `hasDST` getter)
