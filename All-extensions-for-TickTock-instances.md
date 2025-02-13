@@ -37,12 +37,12 @@ As may be clear by now, a a TickTock instance is actually a wrapped `Date`. Here
 
 ☑️ `age` <ins>getter</ins>
 <br>the age in years from the instance date to now.
-<br>**note**: absolute, future instance Dates will also show a value, e.g. `$D().add('1 year').age` => 1
+<br>**Note**: absolute, future instance Dates will also show a value, e.g. `$D().add('1 year').age` => 1
 <br><ins>returns</ins> `Number`
 
 ☑️ `ageFull` <ins>getter</ins>
 <br>the current age for all parts (years, months, days, hours, etc), from the instance Date to now.
-<br>**note**: absolute, future instance Dates will also show a value
+<br>**Note**: absolute, future instance Dates will also show a value
 <br><ins>returns</ins> `String`
 
 </details>
@@ -63,7 +63,7 @@ As may be clear by now, a a TickTock instance is actually a wrapped `Date`. Here
 
 ☑️ `cloneWith(withDate:Date|instance)` <ins>method</ins>
 <br>clone the instance and revalue to `withDate`, preserving the *instance* locale and timeZone information.
-<br>**note**: will, in absence of `withDate`, be equivalent to `instance.clone`
+<br>**Note**: will, in absence of `withDate`, be equivalent to `instance.clone`
 <br><ins>returns</ins> new TickTock instance
 </details>
 
@@ -81,17 +81,17 @@ As may be clear by now, a a TickTock instance is actually a wrapped `Date`. Here
 
 ☑️ `dateTime` <ins>getter</ins>
 <br>date and time values in *user* timeZone, use `[instance].zoneDateTime` for *instance* timeZone.
-<br>**note**: month value is zero based (january = 0)
+<br>**Note**: month value is zero based (january = 0)
 <br><ins>returns</ins> `Object<String, Number> {year, month, date, hours, minutes, seconds, milliSeconds}`
 
 ☑️ `dateTimeValues` <ins>getter</ins>
 <br>values for *user* timeZone, use `zoneDateTimeValues` for *instance* timeZone.
-<br>**note**: month value is zero based (january = 0)
+<br>**Note**: month value is zero based (january = 0)
 <br><ins>returns</ins> `Number[] [year, month, date, hours, minutes, seconds, milliseconds]`
 
 ☑️ `dateValues` <ins>getter</ins>
 <br>values for *user* timeZone, use zoneDateValues for *instance* timeZone.
-<br>**note**: month value is zero based (january = 0)
+<br>**Note**: month value is zero based (january = 0)
 <br><ins>returns</ins> `Number[] [year, month, date]`
 
 ☑️ `day` <ins>getter</ins>
@@ -112,12 +112,12 @@ As may be clear by now, a a TickTock instance is actually a wrapped `Date`. Here
 
 ☑️ `differenceTo(differenceToDate:Date|instance)` <ins>method</ins>
 <br>the difference of the instance Date with `differenceToDate` in years, months ... etc.
-<br>**note**: timeZone specific for both the instance Date and `differenceToDate`.
+<br>**Note**: timeZone specific for both the instance Date and `differenceToDate`.
 <br>In other words, will accurately calculate the difference between two dates in different time zones.
 <br><ins>returns</ins> `Object<String, String|Number`>
 
 ☑️ `differenceUntil(untilDate:Date|TickTock instance)` <ins>method</ins>
-<br>the age from the instance Date to `untilDate`
+<br>the age from the instance Date to `untilDate`, in words ("x years, x months ... etc")
 <br><ins>returns</ins> `String`
 
 ☑️ `DSTActive` <ins>getter</ins>
@@ -215,12 +215,12 @@ As may be clear by now, a a TickTock instance is actually a wrapped `Date`. Here
 <br><ins>returns</ins> `Number`
 
 ☑️ `month` <ins>getter/setter</ins>
-<br>**note**: getter returns zero based value for *user* timeZone (use `[instance].zoneMonth` for the value
+<br>**Note**: getter returns zero based value for *user* timeZone (use `[instance].zoneMonth` for the value
 <br>in the *instance* timeZone),but setter is not zero based (so january is 1)
 <br><ins>returns</ins> `Number`
 
 ☑️ `monthName` <ins>getter</ins>
-<br>**note**: for *user* locale, use zoneMonthName for *instance* locale
+<br>**Note**: for *user* locale, use zoneMonthName for *instance* locale
 <br><ins>returns</ins> `String`
 </details>
 
@@ -249,7 +249,7 @@ As may be clear by now, a a TickTock instance is actually a wrapped `Date`. Here
 <details><summary>O</summary>
 
 ☑️ `offsetFrom(fromDate: Date|TickTock instance|undefined)` <ins>method</ins>
-<br>**note**: assumes Date within *user* timeZone with a plain Date or no `fromDate`.
+<br>**Note**: assumes Date within *user* timeZone with a plain Date or no `fromDate`.
 <br><ins>returns</ins> `Object<String, Array<String>> { fromTZ, toTZ, offset }`
 </details>
 
@@ -283,7 +283,7 @@ As may be clear by now, a a TickTock instance is actually a wrapped `Date`. Here
 
 ☑️ `relocate({locale:String, timeZone:String})` <ins>method</ins>
 <br>change the locale/timeZone information of the instance
-<br>**note**: can also be done with the `localeInfo` setter
+<br>**Note**: can also be done with the `localeInfo` setter
 <br><ins>returns</ins> instance with changed embedded `locale` and/or `timeZone` from parameters
 
 ☑️ `removeTime` <ins>getter</ins>
@@ -302,7 +302,7 @@ As may be clear by now, a a TickTock instance is actually a wrapped `Date`. Here
 
 ☑️ `subtract(whatToSubtract:String|String[])` <ins>method</ins>
 <br>subtracts `whatToSubtract` to the instance Date value.
-<br>**note**: `whatToSubtract` Can be a single string
+<br>**Note**: `whatToSubtract` Can be a single string
 <br>(e.g. '1 week, 3 hours, 5 minutes'), or 1 or more strings (e.g. '2 years', '1 month')
 <br><ins>returns</ins> instance derived with Date value according to subtracted values
 </details>
@@ -338,7 +338,7 @@ As may be clear by now, a a TickTock instance is actually a wrapped `Date`. Here
 
 ☑️ `userLocaleInfo` <ins>getter</ins>
 <br>retrieve the *user* locale information.
-<br>**note**: one can also use a static constructor getter `$D.localeInformation`
+<br>**Note**: one can also use a static constructor getter `$D.localeInformation`
 <br><ins>returns</ins> `Object`
 
 ☑️ `UTC` <ins>getter</ins>
@@ -357,7 +357,7 @@ As may be clear by now, a a TickTock instance is actually a wrapped `Date`. Here
 <details><summary>W</summary>
 
 ☑️ `weekDayName` <ins>getter</ins>
-<br>**note**: returns weekday name in *user* timeZone, use zoneWeekday for *instance* timeZone
+<br>**Note**: returns weekday name in *user* timeZone, use zoneWeekday for *instance* timeZone
 <br><ins>returns</ins> `Number`
 
 ☑️ `weeknr` <ins>getter</ins>
@@ -371,7 +371,7 @@ As may be clear by now, a a TickTock instance is actually a wrapped `Date`. Here
 <details><summary>Y</summary>
 
 ☑️ `year` <ins>getter/setter</ins>
-<br>**note**: getter returns year in *user* timeZone, use `[instance].zoneYear` getter
+<br>**Note**: getter returns year in *user* timeZone, use `[instance].zoneYear` getter
 <br>for year in the *instance* timeZone.
 <br><ins>returns</ins> `Number`
 
