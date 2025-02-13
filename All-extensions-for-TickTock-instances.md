@@ -411,7 +411,7 @@ Use [zoneFormat](#zoneFormat) to format according the embedded locale/timeZone.
 <br>Returns weekday name from *instance* locale
 <br><ins>returns</ins> `String`
 
-<a name="zoneFormat"></a>
+<a id="zoneFormat"></a>
 ☑️ `zoneFormat(formatStr:String[, moreOptions:String])` <ins>method</ins>
 <br>Formats the date according to the parameters. a default `formatOptions` is encapsulated in the instance,
 but can be overridden by providing ones own `formatOptions`. To *add or change* one or more `formatOptions`,
