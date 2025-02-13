@@ -136,7 +136,7 @@ As may be clear by now, a a TickTock instance is actually a wrapped `Date`. Here
 but can be overridden by providing ones own `formatOptions`. To *add or change* one or more `formatOptions`, 
 precede the value with `+`, e.g. `"+l:fr-FR"`.
 <br>The method formats the Date value according to the *user (browser/computer) locale and timeZone*.
-Use [`[instance].zoneFormat`](#zoneFormat) to format according the embedded locale/timeZone.
+Use [[zoneFormat|#zoneFormat]] to format according the embedded locale/timeZone.
 <br>Based on the [dateformat](https://github.com/KooiInc/dateformat) library, see README.MD up there
 <br><ins>returns</ins> `String`
 
