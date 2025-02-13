@@ -20,7 +20,7 @@ Date is invalid, will return `[TickTock constructor].now`
 
 ☑️ `keys` <ins>getter</ins>
 <br>retrieves a sorted list of all (enumerable) keys (getter/method names) of a TickTock instance, sorted alphabetically.
-<br>**Note**: custom methods, created with the enumerable flag set to true will also be listed.
+<br>**Note**: custom methods created with the enumerable flag set to true will also be listed.
 <br><ins>returns</ins> `String[]`
 
 ☑️ `localeInformation` <ins>getter</ins>
