@@ -135,7 +135,7 @@ As may be clear by now, a a TickTock instance is actually a wrapped `Date`. Here
 <br>Formats the date according to the parameters. a default `formatOptions` is encapsulated in the instance,
 but can be overridden by providing ones own `formatOptions`. To *add or change* one or more `formatOptions`, 
 precede the value with `+`, e.g. `"+l:fr-FR"`.
-<br>The method formats the Date value according to the *user* (browser/computer) locale an timeZone.
+<br>The method formats the Date value according to the *user (browser/computer) locale and timeZone*.
 Use `[instance].zoneFormat` to format according the embedded locale/timeZone.
 <br>Based on the [dateformat](https://github.com/KooiInc/dateformat) library, see README.MD up there
 <br><ins>returns</ins> `String`
@@ -415,8 +415,8 @@ Use `[instance].zoneFormat` to format according the embedded locale/timeZone.
 <br>Formats the date according to the parameters. a default `formatOptions` is encapsulated in the instance,
 but can be overridden by providing ones own `formatOptions`. To *add or change* one or more `formatOptions`,
 precede the value with `+`, e.g. `"+l:fr-FR"`.
-<br>The method formats the Date value according to the instance *embedded* locale an timeZone. 
-Use `[instance].zoneFormat` to format according the embedded locale/timeZone.
+<br>The method formats the Date value according to the instance *embedded locale and timeZone*. 
+Use `[instance].format` to format according the embedded locale/timeZone.
 <br>Based on the [dateformat](https://github.com/KooiInc/dateformat) library, see README.MD up there
 <br><ins>returns</ins> `String`
 
