@@ -132,8 +132,10 @@ As may be clear by now, a a TickTock instance is actually a wrapped `Date`. Here
 <br><ins>returns</ins> a new TickTock instance
 
 ☑️ `format(template:String, formatOptions:String)` <ins>method</ins>
-<br>Formats the date according to the parameters. `formatOptions` is encapsulated in the instance,
-<br>based on its localeInfo values and will be used as default value.
+<br>Formats the date according to the parameters. a default `formatOptions` is encapsulated in the instance,
+but can be overridden by providing ones own `formatOptions`.
+<br>The method formats the Date value according to the *user* (browser/computer) locale an timeZone.
+Use `[instance].zoneFormat` to format according the embedded locale/timeZone.
 <br>Based on the [dateformat](https://github.com/KooiInc/dateformat) library, see README.MD up there
 <br><ins>returns</ins> `String`
 
@@ -406,6 +408,14 @@ As may be clear by now, a a TickTock instance is actually a wrapped `Date`. Here
 
 ☑️ `zoneDayname` <ins>getter</ins>
 <br>Returns weekday name from *instance* locale
+<br><ins>returns</ins> `String`
+
+☑️ `zoneFormat(formatStr:String[, moreOptions:String])` <ins>method</ins>
+<br>Formats the date according to the parameters. a default `formatOptions` is encapsulated in the instance,
+but can be overridden by providing ones own `formatOptions`.
+<br>The method formats the Date value according to the instance *embedded* (browser/computer) locale an timeZone. 
+Use `[instance].zoneFormat` to format according the embedded locale/timeZone.
+<br>Based on the [dateformat](https://github.com/KooiInc/dateformat) library, see README.MD up there
 <br><ins>returns</ins> `String`
 
 ☑️ `zoneHours` <ins>getter</ins>
