@@ -413,7 +413,7 @@ Use `[instance].zoneFormat` to format according the embedded locale/timeZone.
 ☑️ `zoneFormat(formatStr:String[, moreOptions:String])` <ins>method</ins>
 <br>Formats the date according to the parameters. a default `formatOptions` is encapsulated in the instance,
 but can be overridden by providing ones own `formatOptions`.
-<br>The method formats the Date value according to the instance *embedded* (browser/computer) locale an timeZone. 
+<br>The method formats the Date value according to the instance *embedded* locale an timeZone. 
 Use `[instance].zoneFormat` to format according the embedded locale/timeZone.
 <br>Based on the [dateformat](https://github.com/KooiInc/dateformat) library, see README.MD up there
 <br><ins>returns</ins> `String`
