@@ -10,6 +10,6 @@ TickTock.js is coded as a [Class Free Object Oriented](https://depth-first.com/a
 ## Wiki contents
 
 ☑️ [[Importing and using the module]]
-<br>☑️ [[The TickTock 'constructor']]
+<br>☑️ [[The TickTock 'constructor' and its static extensions]]
 <br>☑️ [[locale and timeZone sensitivity]]
 <br>☑️ [[Extensions available in TickTock instances]]
