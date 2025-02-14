@@ -1,9 +1,11 @@
 Welcome to the TickTock.js wiki. 
 
-TickTock.js is a nifty [Class Free Object Oriented](https://depth-first.com/articles/2019/03/04/class-free-object-oriented-programming/) ES20xx `Date` extension.
+TickTock.js is an  ES20xx `Date` extension.
 
-It presents a wrapped *locale and time zone sensitive* `JS-Date` 'constructor'. The library has *no dependencies* and a *small footprint*. 
+The library presents a wrapped *locale and time zone sensitive* `JS-Date` 'constructor'. It has *no dependencies* and a *small footprint*. 
 The bundled file size is a mere 20kb.
+
+TickTock.js is coded as a [Class Free Object Oriented](https://depth-first.com/articles/2019/03/04/class-free-object-oriented-programming/) constructor. The code does *not* contain any `this` or `prototype` and creating an instance will not require the `new` keyword.
 
 ## Wiki contents
 
