@@ -119,6 +119,7 @@ If `locale` is given (e.g. `de-DE`, `fr`) and valid the calendar Date instances 
 otherwise the default (user) locale.
 <br><ins>returns</ins> `Object<String, Number|Object<String, Array<TickTock instance>>>`
 
+<a id="customExtensions"></a>
 
 ## Add custom methods and/or getters
 Using the static `addCustom` method one can add one's own methods and/or getters to be used in instances.
