@@ -10,8 +10,9 @@ can be used.
 
 The constructor encapsulates a small number of *static getters/methods*, described hereafter.
 
-☑️ `daysInMonth(month:Number)` <ins>method</ins>
-<br>retrieves the number of days in `month`, a number from 1 (january) to 12 (december).
+☑️ `daysInMonth(month:Number, leapYear:Boolean)` <ins>method</ins>
+<br>retrieves the number of days in `month`, a number from 1 (january) to 12 (december). `leapYear` 
+Is false by default, use true to return the days for february (month 2) in a leap year. 
 <br><ins>returns</ins> `Number (28 - 31)`
 
 ☑️ `from(...numbers:Number[])` <ins>method</ins>
