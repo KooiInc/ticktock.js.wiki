@@ -3,7 +3,8 @@ The TickTock 'constructor' is a simple *function* (see [[Importing and using the
 **Note**: a TickTock instance is actually a [`Proxy`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Proxy)
 for a [`Date`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date) instance.
 <br>When one creates a TickTock instance, it can be used like a regular JS `Date` (e.g. `[TickTock instance].setDate(...)`). 
-In other words: all native methods for a `Date` can be used with an instance.
+In other words: beside a number of custom methods/setters/getters a TickTock instance encapsulates, all native methods for a `Date` 
+can be used.
 
 ## Constructor static methods and getters
 
