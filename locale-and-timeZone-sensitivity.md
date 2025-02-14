@@ -6,13 +6,13 @@ day names using `[instance].zoneNames.dayNames.long`, the latter resulting in an
  *'niedziela', 'poniedziałek', 'wtorek', 'środa', 'czwartek', 'piątek', 'sobota'*. When an instance
  was instantiated with locale: 'zh' and timeZone "Asia/Chongqing", [instance].local will display the date and time *in
  that time zone* vis a vis the user timeZone (so `$D("2000/01/01", {locale: "zh", timeZone: "Asia/Chongqing"}).local`, 
-will display (within the developer timeZone "Europe/Amsterdam"): `"2000/1/1 07:00:00"`).
+will display (within the timeZone "Asia/Chongqing" *relative to the timeZone the instance was created in* (in this case "Europe/Amsterdam"): 
+`"2000/1/1 07:00:00"`).
 
 In summary, a TickTock instance is basically just a JS `Date` as one knows it. 
 <br>Retrieving its values (with getters like `.dateTime`, `dayName` or `monthName`) will return values for the computer/browser/environment 
 locale and timeZone. 
-<br>A TickTock instance can however *also* deliver such values for its embedded locale an timeZone using specific 
-getters like `.zoneDateTime`, `zoneDayname` or `zoneMonthname`.
+<br>A TickTock instance however *also* can be created for a different locale/timeZone and deliver values for its embedded locale an timeZone using specific getters like `.zoneDateTime`, `zoneDayname` or `zoneMonthname`.
 
 ## Example (locale and timeZone sensitivity)
 
