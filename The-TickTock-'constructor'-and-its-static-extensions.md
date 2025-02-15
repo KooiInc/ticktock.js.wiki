@@ -145,13 +145,14 @@ $D("1970/01/01 12:00").addEra.ISO;
   // ↳ '2070-01-01T11:00:00.000Z'
 
 // method
-const qToCustomString = (instance, showDate = true) => ` Resultaten voor kwartaal ${
-  instance.quarterNr} ${(showDate ? `(${instance.local})` : "")}`; 
+const qToCustomString = (instance, showDate = true) => 
+  ` Results voor the ${instance.quarter.toLowerCase()} quarter ${
+      (showDate ? `(${instance.local})` : "")}`;
 $D.addCustom( {
-  name: "kwartaalStr",
+  name: "quarterString",
   method: qToCustomString, } );
-$D("2022/04/01 12:00", {locale: "nl"}).kwartaalStr();
-  // ↳ 'Resultaten voor kwartaal 2 (1-4-2022, 12:00:00)'
-$D("2022/04/01 12:00", {locale: "nl"}).kwartaalStr(false);
-  // ↳ 'Resultaten voor kwartaal 2'
+$D("2022/04/01 12:00", {locale: "en-CA"}).quarterString();
+  // ↳ 'Results voor the second quarter (2022-04-01, 12:00:00 p.m.)'
+$D("2022/08/01 12:00").quarterString(false);
+  // ↳ 'Results for the third quarter'
 ```
