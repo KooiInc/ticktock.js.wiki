@@ -1,4 +1,4 @@
-The library exports the TickTock constructor (see [[The TickTock 'constructor']]) by default, ready for use (creating TickTock instances). 
+The library exports the TickTock constructor (see [[The TickTock 'constructor'|The TickTock 'constructor' and its static extensions]]) by default, ready for use (creating TickTock instances). 
 
 ## Example
 
