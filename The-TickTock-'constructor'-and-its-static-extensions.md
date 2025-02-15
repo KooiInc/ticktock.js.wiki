@@ -121,7 +121,7 @@ otherwise the default (user) locale.
 
 <a id="customExtensions"></a>
 
-## Add custom methods and/or getters
+## <span style="color:red">Add custom methods and/or getters</span>
 Using the static `addCustom` method one can add one's own methods and/or getters to be used in instances.
 
 ☑️ `addCustom({ name, method, enumerable, isGetter })` <ins>method</ins>
