@@ -121,7 +121,7 @@ otherwise the default (user) locale.
 
 <a id="customExtensions"></a>
 
-## <span style="color:red">Add custom methods and/or getters</span>
+## $\textcolor{red}{{Add}~{custom} ~{methods} ~{and}{/}{or} ~{getters}}$
 
 Using the static `addCustom` method one can add one's own methods and/or getters to be used in instances.
 
