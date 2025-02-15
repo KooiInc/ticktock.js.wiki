@@ -329,8 +329,10 @@ Use `[instance].zoneFormat` to format according the embedded locale/timeZone.
 <br><ins>returns</ins> instance with value Date + 1 day
 
 ☑️ `toString(template:String, formatOptions:String)` <ins>method</ins>
-<br>overrides `Date.prototype.toString` with possibility to format the resulting string (see `[instance].format`)
-<br>Without parameters the Date is formatted cf the `Date.prototype.toString` format honoring the with the instance encapsulated timeZone
+<br>overrides `Date.prototype.toString` with possibility to format the resulting string (see `[instance].format`).
+<br>The instance Date value will be formatted as `Date.prototype.toString` but 
+using the values for the *instance encapsulated timeZone* (if applicable). 
+<br>To retrieve the default `Date.prototype.toString()`, use `[instance].value.toString()`.
 <br><ins>returns</ins> `String`
 </details>
 
