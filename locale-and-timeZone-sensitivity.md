@@ -68,7 +68,7 @@ console.log(inChina.info);
    Result (developer time zone is Europe/Amsterdam, so the date wraps because of the time difference)
    --------------------------------------------------------------------------------------------------    
    {
-     note: "'user' are values for your locale/timeZone, 'remote' idem for the instance",
+     note: "'user' are values for your locale/timeZone, 'remote' (if applicable) idem for the instance",
      locales: {
        user: { locale: 'en-US', timeZone: 'Europe/Amsterdam' },
        remote: { locale: 'zh', timeZone: 'Asia/Shanghai' }
