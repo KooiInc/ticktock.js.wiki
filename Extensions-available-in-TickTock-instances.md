@@ -325,6 +325,11 @@ Use `[instance].zoneFormat` to format according the embedded locale/timeZone.
 <br>retrieve the timeZone value (a string) of the instance
 <br><ins>returns</ins> `String`
 
+☑️ `toArray(local:Boolean)` <ins>method</ins>
+<br>Returns an `Array` of the individual date and time values, either for the embedded timeZone
+(`local: false`) or the local environment timeZone (`local: true`). `local` is `false` by default.
+<br><ins>returns</ins> `Array<Number>`
+
 ☑️ `tomorrow` <ins>getter</ins>
 <br><ins>returns</ins> instance with value Date + 1 day
 
