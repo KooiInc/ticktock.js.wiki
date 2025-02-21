@@ -363,13 +363,13 @@ using the values for the *instance encapsulated timeZone* (if applicable).
 
 ☑️ `value` <ins>getter</ins>
 <br><ins>returns</ins> `Date`
-</details>
 
 ☑️ `values(local:Boolean)` <ins>method</ins>
 <br>Returns an `Object` containing individual date and time values, either for the embedded timeZone
 (`local: false`) or the local environment timeZone (`local: true`). `local` is `false` by default. 
 <br>For clarity the timeZone is included in the return value.
 <br><ins>returns</ins> `Object<String, Number|String>`
+</details>
 
 <details><summary>W</summary>
 
