@@ -22,6 +22,7 @@ console.log(now.clone.relocate({timeZone: `Pacific/Auckland`}).differenceTo(now)
   milliseconds: 0,
   diffInDay": 0,
   full: "0 years, 0 months, 0 days, 13 hours, 0 minutes and 0 seconds",
+  timeZonesOffsetDifference: "Pacific/Auckland is 13 hours ahead of UTC"
   clean: "13 hours",
   jsPeriod: "+PT13H",
   ISOPeriod: "PT13H"
