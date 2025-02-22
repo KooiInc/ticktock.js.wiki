@@ -373,10 +373,6 @@ using the values for the *instance encapsulated timeZone* (if applicable).
 
 <details><summary>W</summary>
 
-☑️ `weekDayName` <ins>getter</ins>
-<br>**Note**: returns weekday name in *user* timeZone, use zoneWeekday for *instance* timeZone
-<br><ins>returns</ins> `Number`
-
 ☑️ `weeknr` <ins>getter</ins>
 <br><ins>returns</ins> `Number`
 
