@@ -113,6 +113,10 @@ $D.validateLocaleInformation({locale:`english` /*invalid!*/, timeZone: `Pacific/
 // ↳ {locale: '[user locale]', timeZone: [user time zone id], ...}
 ```
 
+☑️ `weeksInYear(year:Number)` <ins>method</ins>
+<br> Determine number of weeks in `year`
+<br><ins>returns</ins> `Number`
+
 ☑️ `yearCalendar({year:Number, locale:String})` <ins>method</ins>
 <br>creates an Object containing for every month of the `year` an array of TickTock instances for all Dates in that month.
 If `locale` is given (e.g. `de-DE`, `fr`) and valid the calendar Date instances encapsulates that locale, 
