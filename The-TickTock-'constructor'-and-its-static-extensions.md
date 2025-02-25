@@ -20,6 +20,13 @@ Is false by default, use true to return the days for february (month 2) in a lea
 Date is invalid, will return `[TickTock constructor].now`
 <br><ins>returns</ins>  new TickTock instance
 
+☑️ `fromUxTS(epochTimestamp[, localeInformation])` <ins>method</ins>
+<br>tries creating an instance from `epochTimestamp` with `localeInformation` if provided. 
+E.g. `$D.fromUxTS(946681200, {tz: "Asia/Chongqin"})` (2000/01/01 in the Chongqin timeZone). 
+When the `epochTimestamp` can not be converted to `Number` or is not provided, the resulting 
+instance Date value will be `[TickTock constructor].now`
+<br><ins>returns</ins>  new TickTock instance
+
 ☑️ `keys` <ins>getter</ins>
 <br>retrieves a sorted list of all (enumerable) keys (getter/method names) of a TickTock instance, sorted alphabetically.
 <br>**Note**: custom methods created with the enumerable flag set to true will also be listed.
