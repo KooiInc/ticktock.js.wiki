@@ -151,8 +151,8 @@ The `addCustom` parameters are:
 ```javascript
 import $D from "[location of the library]";
 // getter
-$D.addCustom({name: "addEra", method: instance => instance.add("100 years"), isGetter: true});
-$D("1970/01/01 12:00").addEra.ISO;
+$D.addCustom({name: "addCentury", method: instance => instance.add("100 years"), isGetter: true});
+$D("1970/01/01 12:00").addCentury.ISO;
   // ↳ '2070-01-01T11:00:00.000Z'
 
 // method
