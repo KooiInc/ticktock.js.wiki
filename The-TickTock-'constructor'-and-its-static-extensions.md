@@ -157,13 +157,13 @@ $D("1970/01/01 12:00").addEra.ISO;
 
 // method
 const qToCustomString = (instance, showDate = true) => 
-  ` Results voor the ${instance.quarter.toLowerCase()} quarter ${
+  ` Results for the ${instance.quarter.toLowerCase()} quarter ${
       (showDate ? `(${instance.local})` : "")}`;
 $D.addCustom( {
   name: "quarterString",
   method: qToCustomString, } );
 $D("2022/04/01 12:00", {locale: "en-CA"}).quarterString();
-  // ↳ 'Results voor the second quarter (2022-04-01, 12:00:00 p.m.)'
+  // ↳ 'Results for the second quarter (2022-04-01, 12:00:00 p.m.)'
 $D("2022/08/01 12:00").quarterString(false);
   // ↳ 'Results for the third quarter'
 ```
