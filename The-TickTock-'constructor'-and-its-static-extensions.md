@@ -15,6 +15,15 @@ The constructor encapsulates a small number of *static getters/methods*, describ
 Is false by default, use true to return the days for february (month 2) in a leap year. 
 <br><ins>returns</ins> `Number (28 - 31)`
 
+☑️ `format({date:Date, template:String, timeZone:String, locale:String}})` <ins>method</ins>
+<br>Formats a `date` to a string using a `template`, optionally for `locale` and `timeZone` 
+(see the [dateformat](https://github.com/KooiInc/dateformat) library). Default values are:
+<br>- `date`: current date,
+<br>- `template`: "yyyy/mm/dd hh:mmi:ss dp"
+<br>- `timeZone`: browser/local time zone
+<br>- `locale`: browser/locale locale
+<br><ins>returns</ins> `String`
+
 ☑️ `from(...numbers:Number[])` <ins>method</ins>
 <br>tries creating an instance from `...numbers`. E.g. `$D.from(2000, 0, 4, 22)`. When the resulting
 Date is invalid, will return `[TickTock constructor].now`
@@ -129,6 +138,11 @@ $D.validateLocaleInformation({locale:`english` /*invalid!*/, timeZone: `Pacific/
 If `locale` is given (e.g. `de-DE`, `fr`) and valid the calendar Date instances encapsulates that locale, 
 otherwise the default (user) locale.
 <br><ins>returns</ins> `Object<String, Number|Object<String, Array<TickTock instance>>>`
+
+☑️ `values({date:Date, timeZone:String})` <ins>method</ins>
+<br>Determines the values of `date` within `timeZone`. If `date` is not given, the current date is used,
+if `timeZone` is absent, the browser/local timeZone is used.
+<br><ins>returns</ins>Array<Number> [yyyy, m, d, h, m, s]
 
 <a id="customExtensions"></a>
 
