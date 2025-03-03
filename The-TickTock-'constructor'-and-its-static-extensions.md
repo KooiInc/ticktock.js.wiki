@@ -10,67 +10,67 @@ can be used.
 
 The constructor encapsulates a small number of *static getters/methods*, described hereafter.
 
-☑️ `daysInMonth(month:Number, leapYear:Boolean)` <ins>method</ins>
+☑️ `daysInMonth(month:number, leapYear:boolean)` <ins>method</ins>
 <br>retrieves the number of days in `month`, a number from 1 (january) to 12 (december). `leapYear` 
 Is false by default, use true to return the days for february (month 2) in a leap year. 
-<br><ins>returns</ins> `Number (28 - 31)`
+<br><ins>returns</ins> `number (28 - 31)`
 
-☑️ `format({date:Date, template:String, timeZone:String, locale:String}})` <ins>method</ins>
+☑️ `format({date:Date, template:string, timeZone:string, locale:string}})` <ins>method</ins>
 <br>Formats a `date` to a string using a `template`, optionally for `locale` and `timeZone` 
 (see the [dateformat](https://github.com/KooiInc/dateformat) library). Default values are:
 <br>- `date`: current date,
 <br>- `template`: "yyyy/mm/dd hh:mmi:ss dp"
 <br>- `timeZone`: browser/local time zone
 <br>- `locale`: browser/locale locale
-<br><ins>returns</ins> `String`
+<br><ins>returns</ins> `string`
 
-☑️ `from(...numbers:Number[])` <ins>method</ins>
+☑️ `from(...numbers:number[])` <ins>method</ins>
 <br>tries creating an instance from `...numbers`. E.g. `$D.from(2000, 0, 4, 22)`. When the resulting
 Date is invalid, will return `[TickTock constructor].now`
 <br><ins>returns</ins>  new TickTock instance
 
-☑️ `fromUxTS(epochTimestamp[, localeInformation])` <ins>method</ins>
+☑️ `fromUxTS(epochTimestamp:number[,{ locale:string, timeZone:string }])` <ins>method</ins>
 <br>tries creating an instance from `epochTimestamp` with `localeInformation` if provided. 
 E.g. `$D.fromUxTS(946681200, {tz: "Asia/Chongqin"})` (2000/01/01 in the Chongqin timeZone). 
-When the `epochTimestamp` can not be converted to `Number` or is not provided, the resulting 
+When the `epochTimestamp` can not be converted to `number` or is not provided, the resulting 
 instance Date value will be `[TickTock constructor].now`
 <br><ins>returns</ins>  new TickTock instance
 
 ☑️ `keys` <ins>getter</ins>
 <br>retrieves a sorted list of all (enumerable) keys (getter/method names) of a TickTock instance, sorted alphabetically.
 <br>**Note**: custom methods created with the enumerable flag set to true will also be listed.
-<br><ins>returns</ins> `String[]`
+<br><ins>returns</ins> `string[]`
 
 ☑️ `localeInformation` <ins>getter</ins>
 <br>retrieves the users' default locale/timeZone information
-<br><ins>returns</ins> `Object<String, String> {locale, timeZone, calendar, numberingSystem, year, month, day}`
+<br><ins>returns</ins> `Object<string, string> {locale, timeZone, calendar, numberingSystem, year, month, day}`
 
-☑️ `localMonthNames(locale:String)` <ins>method</ins>
+☑️ `localMonthNames(locale:string)` <ins>method</ins>
 <br>retrieves the month names (long and short) for the given `locale` (e.g. `"fr-FR"`, `"zh"`)
-<br><ins>returns</ins> `Object<String, Array<String>> {long, short}`
+<br><ins>returns</ins> `Object<string, Array<string>> {long, short}`
 
-☑️ `localWeekdayNames(locale:String)` <ins>method</ins>
+☑️ `localWeekdayNames(locale:string)` <ins>method</ins>
 <br>retrieves the weekday names (long and short) for the given `locale` (e.g. `"fr-FR"`, `"zh"`)
-<br><ins>returns</ins> `Object<String, Array<String>> {long, short}`
+<br><ins>returns</ins> `Object<string, Array<string>> {long, short}`
 
-☑️ `monthCalendar({year:Number, monthNr:Number, locale:String})` <ins>method</ins>
+☑️ `monthCalendar({year:number, monthNr:number, locale:string})` <ins>method</ins>
 <br>creates an Array containing TickTock instances for all Dates in `month` for `year`.
 If a valid `locale` is given (e.g. `nl-BE`, `pl`) calendar Date instances encapsulate that locale, 
 otherwise the default (user) locale.
 <br>**Note**: `month` is zero based, so january = 0, december = 11.
-<br><ins>returns</ins> `Array<String>`
+<br><ins>returns</ins> `Array<string>`
 
 ☑️ `now` <ins>getter</ins>
 <br>converts the current Date to a TickTock instance, within the user locale/timeZone.
 <br><ins>returns</ins> new TickTock instance
 
-☑️ `timeAcrossZones({timeZoneDate:Date|String, timeZoneID:String, userTimeZoneID:String})` <ins>method</ins>
+☑️ `timeAcrossZones({timeZoneDate:Date|string, timeZoneID:string, userTimeZoneID:string})` <ins>method</ins>
 <br>calculates what date and time it is for `timeZoneDate` in `timeZoneId` in the `userTimeZoneID` time zone. When
 `userTimeZoneID` is not provided, the local computer time zone is used.
 <br>In other words: this function answers the question "*what is the Date (and time) in `userTimeZoneID` for a
 specific Date and time in `timeZoneID`*"?
 <br>**Note**: `timeZoneDate` can *NOT* be a TickTock instance.
-<br><ins>returns</ins> `Object<String, String|Object<String, String>>`
+<br><ins>returns</ins> `Object<string, string|Object<string, string>>`
 
 *Examples* `timeAcrossZones`
 ```javascript
@@ -108,12 +108,12 @@ $D.timeAcrossZones( {
 */
 ```
 
-☑️ `validateLocaleInformation({locale:String, timeZone:String, logError:Boolean})` <ins>method</ins>
+☑️ `validateLocaleInformation({locale:string, timeZone:string, logError:Boolean})` <ins>method</ins>
 <br>validates `locale` and/or `timeZone`. When (one of) `locale`/`timeZone` is not valid, its values
 for the user (your) computer are returned, otherwise an Object for the given values.
 <br>In other words, when `locale` *and* `timeZone` are defined, the *combination* is validated. 
 <br>One can however input *either* a correct `locale` *or* a `timeZone` value.
-<br><ins>returns</ins> `Object<String, String>`
+<br><ins>returns</ins> `Object<string, string>`
 
 *Examples* `validateLocaleInformation`
 ```javascript
@@ -129,20 +129,20 @@ $D.validateLocaleInformation({locale:`english` /*invalid!*/, timeZone: `Pacific/
 // ↳ {locale: '[user locale]', timeZone: [user time zone id], ...}
 ```
 
-☑️ `weeksInYear(year:Number)` <ins>method</ins>
+☑️ `weeksInYear(year:number)` <ins>method</ins>
 <br> Determine number of weeks in `year`
-<br><ins>returns</ins> `Number`
+<br><ins>returns</ins> `number`
 
-☑️ `yearCalendar({year:Number, locale:String})` <ins>method</ins>
+☑️ `yearCalendar({year:number, locale:string})` <ins>method</ins>
 <br>creates an Object containing for every month of the `year` an array of TickTock instances for all Dates in that month.
 If `locale` is given (e.g. `de-DE`, `fr`) and valid the calendar Date instances encapsulates that locale, 
 otherwise the default (user) locale.
-<br><ins>returns</ins> `Object<String, Number|Object<String, Array<TickTock instance>>>`
+<br><ins>returns</ins> `Object<string, number|Object<string, Array<TickTock instance>>>`
 
-☑️ `values({date:Date, timeZone:String})` <ins>method</ins>
+☑️ `values({date:Date, timeZone:string})` <ins>method</ins>
 <br>Determines the values of `date` within `timeZone`. If `date` is not given, the current date is used,
 if `timeZone` is absent, the browser/local timeZone is used.
-<br><ins>returns</ins>Array<Number> [yyyy, m, d, h, m, s]
+<br><ins>returns</ins>Array<number> [yyyy, m, d, h, m, s]
 
 <a id="customExtensions"></a>
 
@@ -155,7 +155,7 @@ Using the static `addCustom` method one can add one's own methods and/or getters
 <br><ins>returns</ins> nothing
 
 The `addCustom` parameters are:
-- `name:String`: the method/getter name
+- `name:string`: the method/getter name
 - `method:Function(instance, ...arguments)`: the method to use. `instance` should always be given
 - `enumerable:Boolean`: default value false. The custom getter/method can be made *enumerable*.  
    &nbsp;&nbsp;In that case its name will show up in the `keys` list
@@ -170,7 +170,7 @@ $D("1970/01/01 12:00").addCentury.ISO;
   // ↳ '2070-01-01T11:00:00.000Z'
 
 // method
-const qToCustomString = (instance, showDate = true) => 
+const qToCustomstring = (instance, showDate = true) => 
   ` Results for the ${instance.quarter.toLowerCase()} quarter ${
       (showDate ? `(${instance.local})` : "")}`;
 $D.addCustom( {
