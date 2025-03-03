@@ -12,8 +12,12 @@ As may be clear by now, a a TickTock instance is actually a wrapped `Date`. Here
 - extension methods/getters returning a TickTock instance can be [*chained*](https://dev.to/sundarbadagala081/javascript-chaining-3h6g), 
 e.g. `[instance].nextWeek.firstWeekDay().ISO`.
 
-<details open><summary>A</summary>
+[A](#A) | [B](#B) | [C](#C) | [D](#D) | [F](#F) | [H](#H)
+| [I](#I) | [L](#L) | [M](#M) | [N](#N) | [O](#O) | [P](#P)
+| [Q](#Q) | [R](#R) | [S](#S) | [T](#T) | [U](#U) | [V](#V)
+| [W](#W) | [Y](#Y) | [Z](#Z)
 
+### A
 ☑️ `add(whatToAdd:String|String[])` <ins>method</ins>
 <br>adds `whatToAdd` to the instance Date value.
 <br>**Note**: `whatToAdd` can be a single string (e.g. '1 week, 3 hours, -5 minutes'), or 1 or more strings (e.g. '2 years', '1 month')
@@ -46,18 +50,13 @@ e.g. `[instance].nextWeek.firstWeekDay().ISO`.
 <br>**Note**: absolute, future instance Dates will also show a value
 <br><ins>returns</ins> `String`
 
-</details>
-
-<details><summary>B</summary>
-
+### B
 ☑️ `between({start, end, include: {start, end}})` <ins>method</ins>
 <br>does the instance Date fall between `start` and `end` (both Date or instance)?
 <br>Optionally include `include.start` and/or `include.end` (Boolean, default false).
 <br><ins>returns</ins> `Boolean`
-</details>
 
-<details><summary>C</summary>
-
+### C
 ☑️ `clone` <ins>getter</ins>
 <br>clone the instance, preserving the *instance* locale and timeZone information
 <br><ins>returns</ins> new TickTock instance
@@ -66,10 +65,8 @@ e.g. `[instance].nextWeek.firstWeekDay().ISO`.
 <br>clone the instance and revalue to `withDate`, preserving the *instance* locale and timeZone information.
 <br>**Note**: will, in absence of `withDate`, be equivalent to `instance.clone`
 <br><ins>returns</ins> new TickTock instance
-</details>
 
-<details><summary>D</summary>
-
+### D
 ☑️ `date` <ins>getter/setter</ins>
 <br>set or get date values (year, month date).
 <br>The getter returns values in the *user* timeZone, use `[instance].zoneDate` for values in *instance* timeZone
@@ -124,10 +121,8 @@ e.g. `[instance].nextWeek.firstWeekDay().ISO`.
 ☑️ `DSTActive` <ins>getter</ins>
 <br>is **D**aylight **S**aving **T**ime active for the instance Date in its timeZone (see also `hasDST` getter)
 <br><ins>returns</ins> `Boolean`
-</details>
 
-<details><summary>F</summary>
-
+### F
 ☑️ `firstWeekday({sunday = false})` <ins>method</ins>
 <br>the Date of the first day of the week (monday by default) of the instance Date
 <br><ins>returns</ins> a new TickTock instance
@@ -144,11 +139,8 @@ Use `[instance].zoneFormat` to format according the embedded locale/timeZone.
 ☑️ `fullMonth(forLocale:String)` <ins>method</ins>
 <br>creates an Array containing all dates within the month of the instance Date. Optionally for locale `forLocale`.
 <br><ins>returns</ins> `Array<TickTock instance>`
-</details>
 
-<details><summary>H</summary>
-
-<a name="H"></a>
+### H
 ☑️ `hasDST` <ins>getter</ins>
 <br>is **D**aylight **S**aving **T**ime used in the *instance* timeZone?
 <br><ins>returns</ins> `Boolean`
@@ -156,10 +148,8 @@ Use `[instance].zoneFormat` to format according the embedded locale/timeZone.
 ☑️ `hours` <ins>getter/setter</ins>
 <br>getter returns value for *user* timeZone, use `[instance].zoneHours` for *instance* timeZone value.
 <br><ins>returns</ins> `Number`
-</details>
 
-<details><summary>I</summary>
-
+### I
 ☑️ `info` <ins>getter</ins>
 <br>aggregated information about the instance (for user and *instance* locale/timeZone).
 <br><ins>returns</ins> `Object` See example above
@@ -179,10 +169,8 @@ Use `[instance].zoneFormat` to format according the embedded locale/timeZone.
 ☑️ `isPast` <ins>getter</ins>
 <br>is the instance Date in the past?
 <br><ins>returns</ins> `Boolean`
-</details>
 
-<details><summary>L</summary>
-
+### L
 ☑️ `local` <ins>getter</ins>
 <br>shorthand for `toLocaleString` (using the *instance* locale and timeZone)
 <br><ins>returns</ins> `String`
@@ -206,10 +194,8 @@ Use `[instance].zoneFormat` to format according the embedded locale/timeZone.
 ☑️ `localTime` <ins>getter</ins>
 <br>shorthand for `toLocaleTimeString` (using the *instance* locale and timeZone).
 <br><ins>returns</ins> `String`
-</details>
 
-<details><summary>M</summary>
-
+### M
 ☑️ `milliseconds` <ins>getter/setter</ins>
 <br>The number of milliseconds of the instance Date.
 <br><ins>returns</ins> `Number`
@@ -226,10 +212,8 @@ Use `[instance].zoneFormat` to format according the embedded locale/timeZone.
 ☑️ `monthName` <ins>getter</ins>
 <br>**Note**: for *user* locale, use zoneMonthName for *instance* locale
 <br><ins>returns</ins> `String`
-</details>
 
-<details><summary>N</summary>
-
+### N
 ☑️ `names` <ins>getter</ins>
 <br>names for months (short/long), weekdays (short/long), month, weekday within the *user* locale/timeZone.
 <br>Use `[instance].zoneNames` for the same within the *instance* locale/timeZone.
@@ -248,17 +232,13 @@ Use `[instance].zoneFormat` to format according the embedded locale/timeZone.
 
 ☑️ `nextYear` <ins>getter</ins>
 <br><ins>returns</ins> instance with value Date + one year
-</details>
 
-<details><summary>O</summary>
-
+### O
 ☑️ `offsetFrom(fromDate: Date|TickTock instance|undefined)` <ins>method</ins>
 <br>**Note**: assumes Date within *user* timeZone with a plain Date or no `fromDate`.
 <br><ins>returns</ins> `Object<String, Array<String>> { fromTZ, toTZ, offset }`
-</details>
 
-<details><summary>P</summary>
-
+### P
 ☑️ `previous(day:String)` <ins>method</ins>
 <br>retrieve new instance for previous `day` (the english weekday name,
 <br>either short or long, case insensitive, e.g. 'mon' or 'MONDAY')
@@ -272,19 +252,15 @@ Use `[instance].zoneFormat` to format according the embedded locale/timeZone.
 
 ☑️ `previousYear` <ins>getter</ins>
 <br><ins>returns</ins> instance with value Date - one year
-</details>
 
-<details><summary>Q</summary>
-
+### Q
 ☑️ `quarter` <ins>getter</ins>
 <br><ins>returns</ins> `String` (First, ..., Fourth)
 
 ☑️ `quarterNr` <ins>getter</ins>
 <br><ins>returns</ins> `Number` (1 - 4)
-</details>
 
-<details><summary>R</summary>
-
+### R
 ☑️ `relocate({locale:String, timeZone:String})` <ins>method</ins>
 <br>change the locale/timeZone information of the instance
 <br>**Note**: can also be done with the `localeInfo` setter
@@ -296,10 +272,8 @@ Use `[instance].zoneFormat` to format according the embedded locale/timeZone.
 ☑️ `revalue(newValue:Date)` <ins>method</ins>
 <br>change the instance Date value
 <br><ins>returns</ins> The instance with Date from `newValue`
-</details>
 
-<details><summary>S</summary>
-
+### S
 ☑️ `seconds` <ins>getter/setter</ins>
 <br>get/set seconds of the instance Date.
 <br><ins>returns</ins> `Number`
@@ -309,10 +283,8 @@ Use `[instance].zoneFormat` to format according the embedded locale/timeZone.
 <br>**Note**: `whatToSubtract` Can be a single string
 <br>(e.g. '1 week, 3 hours, 5 minutes'), or 1 or more strings (e.g. '2 years', '1 month')
 <br><ins>returns</ins> instance derived with Date value according to subtracted values
-</details>
 
-<details><summary>T</summary>
-
+### T
 ☑️ `time` <ins>getter/setter</ins>
 <br>getter returns values for *user* timeZone, use `[instance].zoneTime` for localized time values.
 <br><ins>returns</ins> `Object<String, Number} {hours, minutes, seconds, milliseconds}`
@@ -339,10 +311,8 @@ Use `[instance].zoneFormat` to format according the embedded locale/timeZone.
 using the values for the *instance encapsulated timeZone* (if applicable). 
 <br>To retrieve the default `Date.prototype.toString()`, use `[instance].value.toString()`.
 <br><ins>returns</ins> `String`
-</details>
 
-<details><summary>U</summary>
-
+### U
 ☑️ `unixEpochTimestamp` <ins>getter</ins>
 <br>retrieve the instances' Date unix timestamp
 <br><ins>returns</ins> `Number`
@@ -357,10 +327,8 @@ using the values for the *instance encapsulated timeZone* (if applicable).
 
 ☑️ `UTCOffset` <ins>getter</ins>
 <br><ins>returns</ins> `{fromTZ:String ('UTC'), toTZ:String (embedded timeZone), offset:String (+/-hh:mm)}`
-</details>
 
-<details><summary>V</summary>
-
+### V
 ☑️ `value` <ins>getter</ins>
 <br><ins>returns</ins> `Date`
 
@@ -369,20 +337,16 @@ using the values for the *instance encapsulated timeZone* (if applicable).
 (`local: false`) or the local environment timeZone (`local: true`). `local` is `false` by default. 
 <br>For clarity the timeZone is included in the return value.
 <br><ins>returns</ins> `Object<String, Number|String>`
-</details>
 
-<details><summary>W</summary>
-
+### W
 ☑️ `weeknr` <ins>getter</ins>
 <br><ins>returns</ins> `Number`
 
 ☑️ `weeksInYear` <ins>getter</ins>
 <br>the number of weeks in the instance Date year
 <br><ins>returns</ins> `Number`
-</details>
 
-<details><summary>Y</summary>
-
+### Y
 ☑️ `year` <ins>getter/setter</ins>
 <br>**Note**: getter returns year in *user* timeZone, use `[instance].zoneYear` getter
 <br>for year in the *instance* timeZone.
@@ -390,10 +354,8 @@ using the values for the *instance encapsulated timeZone* (if applicable).
 
 ☑️ `yesterday` <ins>getter</ins>
 <br><ins>returns</ins> instance with value Date - one day
-</details>
 
-<details><summary>Z</summary>
-
+### Z
 ☑️ `zoneDate` <ins>getter</ins>
 <br>Returns Date values Object for *instance* timeZone
 <br><ins>returns</ins> `Object<String, Number|String> {values4Timezone, year, month, date}`
@@ -464,4 +426,3 @@ Use `[instance].format` to format according the embedded locale/timeZone.
 ☑️ `zoneYear` <ins>getter</ins>
 <br>Returns the instance Date year value within the *instance* timeZone
 <br><ins>returns</ins> `Number`
-</details>
