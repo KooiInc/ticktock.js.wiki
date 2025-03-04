@@ -142,7 +142,7 @@ otherwise the default (user) locale.
 ☑️ `values({date:Date, timeZone:string})` <ins>method</ins>
 <br>Determines the values of `date` within `timeZone`. If `date` is not given, the current date is used,
 if `timeZone` is absent, the browser/local timeZone is used.
-<br><ins>returns</ins> `Array<number>` [yyyy, m, d, h, m, s]
+<br><ins>returns</ins> `Array<number>` [yyyy, m, d, h, m, s, ms]
 
 <a id="customExtensions"></a>
 
