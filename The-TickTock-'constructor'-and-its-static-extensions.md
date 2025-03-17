@@ -15,6 +15,11 @@ The constructor encapsulates a small number of *static getters/methods*, describ
 Is false by default, use true to return the days for february (month 2) in a leap year. 
 <br><ins>returns</ins> `number (28 - 31)`
 
+☑️ `DSTActive({date:date|TickTock instance|undefined, timeZone:string|undefined})` <ins>method</ins>
+<br>determines if Daylight Saving Time (DST) for `date` (or when undefined, now) within `timeZone` (or environment time zone)
+is active. Also returns false when DST is not used in the given time zone.
+<br><ins>returns</ins> `boolean`
+
 ☑️ `format({date:Date, template:string[, timeZone:string, locale:string]}})` <ins>method</ins>
 <br>Formats a `date` to a string using a `template`, optionally for `locale` and `timeZone` 
 (see the [dateformat](https://github.com/KooiInc/dateformat) library). Default values are:
@@ -38,11 +43,6 @@ instance Date value will be `[TickTock constructor].now`
 
 ☑️ `hasDST({date:date|TickTock instance|undefined, timeZone:string|undefined})` <ins>method</ins>
 <br>retrieves if `date` (or when undefined, now) within `timeZone` (or environment time zone) uses Daylight Saving Time.
-<br><ins>returns</ins> `boolean`
-
-☑️ `DSTActive({date:date|TickTock instance|undefined, timeZone:string|undefined})` <ins>method</ins>
-<br>determines if Daylight Saving Time (DST) for `date` (or when undefined, now) within `timeZone` (or environment time zone) 
-is active. Also returns false when DST is not used in the given time zone.
 <br><ins>returns</ins> `boolean`
 
 ☑️ `keys` <ins>getter</ins>
