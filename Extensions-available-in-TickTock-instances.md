@@ -192,6 +192,8 @@ Use `[instance].zoneFormat` to format according the embedded locale/timeZone.
 
 ☑️ `localeInfo` <ins>getter/setter</ins>
 <br>the locale/timeZone information encapsulated within the instance.
+<br>The setter takes `{locale: [value], timeZone: [value]}` as values.
+<br>See the constructor static method [validateLocaleInformation](https://github.com/KooiInc/ticktock.js/wiki/The-TickTock-%27constructor%27-and-its-static-extensions#validateLocaleInformation) for more information.
 <br><ins>returns</ins> `Object<string, string> {locale, timeZone, calendar, numberingSystem year, month, day}`
 
 ☑️ `localeString` <ins>getter</ins>
