@@ -116,6 +116,7 @@ $D.timeAcrossZones( {
 }
 */
 ```
+<a id="validateLocaleInformation"></a>
 
 ☑️ `validateLocaleInformation({locale:string, timeZone:string, logError:Boolean})` <ins>method</ins>
 <br>validates `locale` and/or `timeZone`. When (one of) `locale`/`timeZone` is not valid, its values
