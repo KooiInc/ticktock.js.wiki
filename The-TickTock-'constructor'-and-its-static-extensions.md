@@ -133,11 +133,11 @@ import $D from "[location of the library]";
 $D.validateLocaleInformation({locale:`fr-FR`})
  // ↳ {locale: 'fr-FR', timeZone: [user time zone id], ...}
 
-$D.validateLocaleInformation({timeZone: `Pacific/Auland`}) 
-// ↳ {locale: '[user locale]', timeZone: 'Pacific/Auland', ...}
+$D.validateLocaleInformation({timeZone: `Pacific/Auckland`}) 
+// ↳ {locale: '[user locale]', timeZone: 'Pacific/Auckland', ...}
 
-$D.validateLocaleInformation({locale:`en_invalid` /*invalid!*/, timeZone: `Pacific/Auland`}) 
-// ↳ {locale: '[user locale]', timeZone: "Pacific/Auland", ...}
+$D.validateLocaleInformation({locale:`en_invalid` /*invalid!*/, timeZone: `Pacific/Auckland`}) 
+// ↳ {locale: '[environment locale]', timeZone: "Pacific/Auckland", ...}
 ```
 
 ☑️ `weeksInYear(year:number)` <ins>method</ins>
