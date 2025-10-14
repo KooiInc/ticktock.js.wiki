@@ -144,8 +144,16 @@ Use `[instance].zoneFormat` to format according the embedded locale/timeZone.
 <br><ins>returns</ins> `string`
 
 ☑️ `fullMonth(forLocale:string)` <ins>method</ins>
-<br>creates an Array containing all dates within the month of the instance Date. Optionally for locale `forLocale`.
+<br>creates an Array containing all dates within the month the instance Date
+is part of. Optionally for locale `forLocale`, otherwise for the instance locale.
 <br><ins>returns</ins> `Array<TickTock instance>`
+
+☑️ `fullWeek(startSunday:bool = false)` <ins>method</ins>
+<br>delivers an array of ticktock instances of the week the instance is part of, starting
+with sunday (`startSunday: true`) or monday.
+<br>When `startSunday` is falsy  the first week day is inferred from `[instance].localeInfo.weekInfo`. 
+<br>**Note**: `weekInfo` is *not* available in firefox.
+<br><ins>returns</ins> `{weekStart: string, inputDate: instance, dates: instance[]}`
 
 ### H
 ☑️ `hasDST` <ins>getter</ins>
