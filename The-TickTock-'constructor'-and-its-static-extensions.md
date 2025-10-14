@@ -116,12 +116,14 @@ $D.timeAcrossZones( {
 }
 */
 ```
+<a name="validateLocaleInformation"></a>
 
 ☑️ `validateLocaleInformation({locale:string, timeZone:string, logError:Boolean})` <ins>method</ins>
 <br>validates `locale` and/or `timeZone`. When (one of) `locale`/`timeZone` is not valid, its values
 for the user (your) computer are returned, otherwise an Object for the given values.
-<br>In other words, when `locale` *and* `timeZone` are defined, the *combination* is validated. 
-<br>One can however input *either* a correct `locale` *or* a `timeZone` value.
+<br>One can input a correct `locale`, a `timeZone` value or both. If one of those 
+does not match a console message will display the problem and the value will be replaced 
+by the environment value.
 <br><ins>returns</ins> `Object<string, string>`
 
 *Examples* `validateLocaleInformation`
@@ -131,11 +133,11 @@ import $D from "[location of the library]";
 $D.validateLocaleInformation({locale:`fr-FR`})
  // ↳ {locale: 'fr-FR', timeZone: [user time zone id], ...}
 
-$D.validateLocaleInformation({timeZone: `Pacific/Auland`}) 
-// ↳ {locale: '[user locale]', timeZone: 'Pacific/Auland', ...}
+$D.validateLocaleInformation({timeZone: `Pacific/Auckland`}) 
+// ↳ {locale: '[user locale]', timeZone: 'Pacific/Auckland', ...}
 
-$D.validateLocaleInformation({locale:`english` /*invalid!*/, timeZone: `Pacific/Auland`}) 
-// ↳ {locale: '[user locale]', timeZone: [user time zone id], ...}
+$D.validateLocaleInformation({locale:`en_invalid` /*invalid!*/, timeZone: `Pacific/Auckland`}) 
+// ↳ {locale: '[environment locale]', timeZone: "Pacific/Auckland", ...}
 ```
 
 ☑️ `weeksInYear(year:number)` <ins>method</ins>
