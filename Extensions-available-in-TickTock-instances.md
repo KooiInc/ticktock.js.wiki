@@ -132,6 +132,8 @@ native form *or* in the rewritten change[...] (e.g. `[instance].changeFullYear`)
 ### F
 ☑️ `firstWeekday({sunday = false})` <ins>method</ins>
 <br>the Date of the first day of the week (monday by default) of the instance Date
+<br>When `sunday` is falsy  the first week day is inferred from `[instance].localeInfo.weekInfo`.
+<br>**Note**: `weekInfo` is *not* available in firefox.****
 <br><ins>returns</ins> a new TickTock instance
 
 ☑️ `format(template:string, formatOptions:string)` <ins>method</ins>
