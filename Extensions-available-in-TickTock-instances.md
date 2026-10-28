@@ -57,13 +57,6 @@ e.g. `[instance].nextWeek.firstWeekDay().ISO`.
 <br><ins>returns</ins> `boolean`
 
 ### C
-☑️ `change[...]` <ins>method</ins>
-<br>The native set[...] methods of a `Date` (e.g. `.setFullYear`) for a TickTock instance can be used in their
-native form *or* in the rewritten change[...] (e.g. `[instance].changeFullYear`).
-<br>This has the advantage that an instance date change can be chained 
-(e.g. `[instance].changeFullYear(2000).changeHours(23)`). 
-<br><ins>returns</ins> the current TickTock instance
-
 ☑️ `clone` <ins>getter</ins>
 <br>clone the instance, preserving the *instance* locale and timeZone information
 <br><ins>returns</ins> new TickTock instance
@@ -296,6 +289,14 @@ with sunday (`startSunday: true`) or monday.
 ☑️ `seconds` <ins>getter/setter</ins>
 <br>get/set seconds of the instance Date.
 <br><ins>returns</ins> `number`
+
+☑️ `set[...]` <ins>method</ins>
+<br>The native set[...] methods of a `Date` (e.g. `.setFullYear`) 
+for a TickTock instance can be used.
+<br>Using native methods *does* change the instance date value.
+<br>Invoked set[...] methods may be chained 
+(e.g. `[instance].setFullYear(2000).setHours(23)`).
+<br><ins>returns</ins> the current TickTock instance
 
 ☑️ `setDateValues({year:number, month:number, date:number})` <ins>method</ins>
 <br>Set the `year`, `month` (zero based) and/or `date` part of a TickTock instance.
