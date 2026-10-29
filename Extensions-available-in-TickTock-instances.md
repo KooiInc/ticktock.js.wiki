@@ -143,11 +143,11 @@ Use `[instance].zoneFormat` to format according the embedded locale/timeZone.
 is part of. Optionally for locale `forLocale`, otherwise for the instance locale.
 <br><ins>returns</ins> `Array<TickTock instance>`
 
-☑️ `fullWeek(startSunday:bool = false)` <ins>method</ins>
+☑️ `fullWeek(startDay:string|undefined)` <ins>method</ins>
 <br>delivers an array of ticktock instances of the week the instance is part of, starting
-with sunday (`startSunday: true`) or monday.
-<br>When `startSunday` is falsy  the first week day is inferred from `[instance].localeInfo.weekInfo`. 
-<br>**Note**: `weekInfo` is *not* available in firefox.
+with `[startDay]` (English weekday name, case insensitive) if provided, 
+inferred from `[instance].localeInfo.weekInfo` if available in the browser, or Monday.
+<br>**Note**: `weekInfo` is *not* available in Firefox.
 <br><ins>returns</ins> `{weekStart: string, inputDate: instance, dates: instance[]}`
 
 ### H
