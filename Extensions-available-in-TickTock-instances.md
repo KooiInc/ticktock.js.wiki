@@ -123,10 +123,11 @@ e.g. `[instance].nextWeek.firstWeekDay().ISO`.
 <br><ins>returns</ins> `boolean`
 
 ### F
-☑️ `firstWeekday({sunday = false})` <ins>method</ins>
+☑️ `firstWeekday(startDay:string|undefined)` <ins>method</ins>
 <br>the Date of the first day of the week (monday by default) of the instance Date
-<br>When `sunday` is falsy  the first week day is inferred from `[instance].localeInfo.weekInfo`.
-<br>**Note**: `weekInfo` is *not* available in firefox.
+<br>When `[startDay]` is falsy  the first week day is inferred from `[instance].localeInfo.weekInfo`
+  if available in your browser, otherwise it's Monday.
+<br>**Note**: `weekInfo` is *not* available in Firefox.
 <br><ins>returns</ins> a new TickTock instance
 
 ☑️ `format(template:string, formatOptions:string)` <ins>method</ins>
