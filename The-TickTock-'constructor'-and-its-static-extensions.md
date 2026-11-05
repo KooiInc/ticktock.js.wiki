@@ -24,6 +24,7 @@ is active. Also returns false when DST is not used in the given time zone.
 <br>tries to create a TickTock instance from [dateString], using the formatting from [format].
 <br>format is a string with 3 characters for year, month and date (e.g. "ymd", "mdy" etc. Default "ymd")
 <br>invalid input results in a TickTock instance for now (and a warning in the console).
+<br><ins>returns</ins> new TickTock instance
 
 ☑️ `format({date:Date, template:string[, timeZone:string, locale:string]}})` <ins>method</ins>
 <br>Formats a `date` to a string using a `template`, optionally for `locale` and `timeZone` 
