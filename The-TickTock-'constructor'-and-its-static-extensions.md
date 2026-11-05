@@ -20,6 +20,11 @@ Is false by default, use true to return the days for february (month 2) in a lea
 is active. Also returns false when DST is not used in the given time zone.
 <br><ins>returns</ins> `boolean`
 
+☑️ `dtFromString(dateString:string, format:string)` <ins>method</ins>
+<br>tries to create a TickTock instance from [dateString], using the formatting from [format].
+<br>format is a string with 3 characters for year, month and date (e.g. "ymd", "mdy" etc. Default "ymd")
+<br>invalid input results in a TickTock instance for now (and a warning in the console).
+
 ☑️ `format({date:Date, template:string[, timeZone:string, locale:string]}})` <ins>method</ins>
 <br>Formats a `date` to a string using a `template`, optionally for `locale` and `timeZone` 
 (see the [dateformat](https://github.com/KooiInc/dateformat) library). Default values are:
